@@ -12,9 +12,9 @@ Traditional Chinese medicine is a complete system of health care that developed 
 
 Two tools sit at the heart of most practices:
 
-    Acupuncture, which uses very fine, sterile needles placed at specific points on the body.
+* **Acupuncture**, which uses very fine, sterile needles placed at specific points on the body.
 
-    Chinese herbal medicine, which uses formulas that typically combine anywhere from two to twenty herbs, taken as teas, raw herbs, pills or tinctures.
+* **Chinese herbal medicine**, which uses formulas that typically combine anywhere from two to twenty herbs, taken as teas, raw herbs, pills or tinctures.
 
 Diagnosis looks different from a typical clinic visit. In addition to a detailed health history, a practitioner will usually look at the tongue and feel the pulse at both wrists. These observations help shape a diagnosis in Chinese medical terms and guide the treatment plan.
 
